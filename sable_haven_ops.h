@@ -12,5 +12,7 @@ void transpose_square_matrix_inplace();
 void backspace_string_compare();
 void reverse_bits_in_word();
 void solve_chinese_remainder_pair();
+void test_points_same_side();
+void rotate_nibbles_in_word();
 
 #endif

@@ -13,6 +13,8 @@ int main() {
     backspace_string_compare();
     reverse_bits_in_word();
     solve_chinese_remainder_pair();
+    test_points_same_side();
+    rotate_nibbles_in_word();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

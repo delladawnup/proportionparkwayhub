@@ -60,3 +60,14 @@ void solve_chinese_remainder_pair() {
     }
     (void)solution;
 }
+
+void rotate_nibbles_in_word() {
+    unsigned int word = 0x12345678u;
+    unsigned int rotated = 0u;
+    for (unsigned int nibble = 0; nibble < 8u; ++nibble) {
+        unsigned int source = (nibble + 1u) % 8u;
+        rotated |= ((word >> (4u * source)) & 0xFu) << (4u * nibble);
+    }
+    unsigned int result = rotated;
+    (void)result;
+}
