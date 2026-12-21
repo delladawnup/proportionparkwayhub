@@ -23,3 +23,15 @@ void transpose_square_matrix_inplace() {
     int result = upper_sum;
     (void)result;
 }
+
+void reverse_bits_in_word() {
+    unsigned int word = 0x12345678u;
+    unsigned int reversed = 0u;
+    int remaining = 32;
+    while (remaining-- > 0) {
+        reversed = (reversed << 1) | (word & 1u);
+        word >>= 1;
+    }
+    unsigned int result = reversed;
+    (void)result;
+}

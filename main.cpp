@@ -11,6 +11,8 @@ int main() {
     compute_max_row_sum_norm();
     transpose_square_matrix_inplace();
     backspace_string_compare();
+    reverse_bits_in_word();
+    solve_chinese_remainder_pair();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

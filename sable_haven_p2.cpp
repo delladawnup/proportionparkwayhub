@@ -51,3 +51,12 @@ void backspace_string_compare() {
     bool equal = ts == tt;
     (void)equal;
 }
+
+void solve_chinese_remainder_pair() {
+    long long a1 = 2, m1 = 3, a2 = 3, m2 = 5;
+    long long solution = -1;
+    for (long long x = 0; x < m1 * m2; ++x) {
+        if (x % m1 == a1 && x % m2 == a2) { solution = x; break; }
+    }
+    (void)solution;
+}
