@@ -36,3 +36,18 @@ void compute_max_row_sum_norm() {
     int result = infinity_norm * 100 + one_norm;
     (void)result;
 }
+
+void backspace_string_compare() {
+    std::string s = "ab#c", t = "ad#c";
+    auto typed = [](const std::string& in) {
+        std::string out;
+        for (char c : in) {
+            if (c == '#') { if (!out.empty()) out.pop_back(); }
+            else out.push_back(c);
+        }
+        return out;
+    };
+    std::string ts = typed(s), tt = typed(t);
+    bool equal = ts == tt;
+    (void)equal;
+}
