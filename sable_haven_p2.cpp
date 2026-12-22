@@ -71,3 +71,22 @@ void rotate_nibbles_in_word() {
     unsigned int result = rotated;
     (void)result;
 }
+
+void decode_base16_hex() {
+    std::string hex = "4869213f";
+    std::string decoded;
+    bool valid = hex.size() % 2 == 0;
+    for (std::size_t i = 0; i + 1 < hex.size(); i += 2) {
+        int values[2] = {0, 0};
+        for (int k = 0; k < 2; ++k) {
+            char ch = hex[i + static_cast<std::size_t>(k)];
+            if (ch >= '0' && ch <= '9') values[k] = ch - '0';
+            else if (ch >= 'a' && ch <= 'f') values[k] = ch - 'a' + 10;
+            else if (ch >= 'A' && ch <= 'F') values[k] = ch - 'A' + 10;
+            else valid = false;
+        }
+        decoded += static_cast<char>(values[0] * 16 + values[1]);
+    }
+    std::size_t result = decoded.size() + (valid ? 100 : 0);
+    (void)result;
+}

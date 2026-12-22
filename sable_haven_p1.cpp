@@ -50,3 +50,16 @@ void test_points_same_side() {
     int result = same_side;
     (void)result;
 }
+
+void parse_hex_text() {
+    std::string hex = "7fE3";
+    long long value = 0;
+    for (char c : hex) {
+        int digit;
+        if (c >= '0' && c <= '9') digit = c - '0';
+        else if (c >= 'a' && c <= 'f') digit = c - 'a' + 10;
+        else digit = c - 'A' + 10;
+        value = value * 16 + digit;
+    }
+    (void)value;
+}

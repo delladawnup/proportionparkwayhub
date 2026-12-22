@@ -14,5 +14,7 @@ void reverse_bits_in_word();
 void solve_chinese_remainder_pair();
 void test_points_same_side();
 void rotate_nibbles_in_word();
+void parse_hex_text();
+void decode_base16_hex();
 
 #endif

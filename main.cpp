@@ -15,6 +15,8 @@ int main() {
     solve_chinese_remainder_pair();
     test_points_same_side();
     rotate_nibbles_in_word();
+    parse_hex_text();
+    decode_base16_hex();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();
