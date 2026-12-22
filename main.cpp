@@ -17,6 +17,8 @@ int main() {
     rotate_nibbles_in_word();
     parse_hex_text();
     decode_base16_hex();
+    count_bit_stuffing_insertions();
+    round_down_power_of_two();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

@@ -63,3 +63,22 @@ void parse_hex_text() {
     }
     (void)value;
 }
+
+void count_bit_stuffing_insertions() {
+    std::string bits = "01111110111111011111";
+    int consecutive_ones = 0;
+    int stuffed = 0;
+    for (char bit : bits) {
+        if (bit == '1') {
+            ++consecutive_ones;
+            if (consecutive_ones == 5) {
+                ++stuffed;
+                consecutive_ones = 0;
+            }
+        } else {
+            consecutive_ones = 0;
+        }
+    }
+    int result = stuffed;
+    (void)result;
+}

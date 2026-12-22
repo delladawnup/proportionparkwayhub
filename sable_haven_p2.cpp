@@ -90,3 +90,16 @@ void decode_base16_hex() {
     std::size_t result = decoded.size() + (valid ? 100 : 0);
     (void)result;
 }
+
+void round_down_power_of_two() {
+    unsigned int value = 777u;
+    unsigned int highest = 0u;
+    for (unsigned int candidate = 1u; candidate <= value && candidate != 0u; candidate <<= 1) {
+        highest = candidate;
+        if (candidate == 0x80000000u) {
+            break;
+        }
+    }
+    unsigned int result = highest;
+    (void)result;
+}

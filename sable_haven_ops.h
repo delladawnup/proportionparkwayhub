@@ -16,5 +16,7 @@ void test_points_same_side();
 void rotate_nibbles_in_word();
 void parse_hex_text();
 void decode_base16_hex();
+void count_bit_stuffing_insertions();
+void round_down_power_of_two();
 
 #endif
