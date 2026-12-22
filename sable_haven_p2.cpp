@@ -103,3 +103,16 @@ void round_down_power_of_two() {
     unsigned int result = highest;
     (void)result;
 }
+
+void compute_interquartile_range() {
+    std::vector<int> v = {6, 7, 15, 36, 39, 40, 41, 42, 43, 47, 49};
+    std::size_t n = v.size();
+    auto median_of = [&](std::size_t lo, std::size_t hi) {
+        std::size_t len = hi - lo;
+        return len % 2 == 1 ? static_cast<double>(v[lo + len / 2]) : (v[lo + len / 2 - 1] + v[lo + len / 2]) / 2.0;
+    };
+    double q1 = median_of(0, n / 2);
+    double q3 = median_of((n + 1) / 2, n);
+    double iqr = q3 - q1;
+    (void)iqr;
+}

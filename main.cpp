@@ -19,6 +19,8 @@ int main() {
     decode_base16_hex();
     count_bit_stuffing_insertions();
     round_down_power_of_two();
+    find_duplicate_by_xor();
+    compute_interquartile_range();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

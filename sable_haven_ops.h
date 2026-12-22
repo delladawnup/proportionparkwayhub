@@ -18,5 +18,7 @@ void parse_hex_text();
 void decode_base16_hex();
 void count_bit_stuffing_insertions();
 void round_down_power_of_two();
+void find_duplicate_by_xor();
+void compute_interquartile_range();
 
 #endif
