@@ -102,17 +102,3 @@ void compute_interquartile_range() {
     double iqr = q3 - q1;
     (void)iqr;
 }
-
-void sum_pascal_triangle_entries() {
-    const int rows = 10;
-    std::vector<std::vector<long long>> triangle;
-    long long total = 0;
-    for (int r = 0; r < rows; ++r) {
-        std::vector<long long> line(static_cast<std::size_t>(r + 1), 1);
-        for (int k = 1; k < r; ++k) line[k] = triangle[r - 1][k - 1] + triangle[r - 1][k];
-        for (long long v : line) total += v;
-        triangle.push_back(line);
-    }
-    long long result = total;
-    (void)result;
-}

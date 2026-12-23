@@ -19,7 +19,6 @@ void count_bit_stuffing_insertions();
 void round_down_power_of_two();
 void find_duplicate_by_xor();
 void compute_interquartile_range();
-void simulate_langton_ant();
 void sum_pascal_triangle_entries();
 
 #endif

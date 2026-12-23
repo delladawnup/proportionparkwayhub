@@ -86,22 +86,16 @@ void find_duplicate_by_xor() {
     (void)duplicate;
 }
 
-void simulate_langton_ant() {
-    const int size = 25;
-    std::vector<std::vector<int>> board(size, std::vector<int>(size, 0));
-    int x = size / 2, y = size / 2, dir = 0;
-    const int dx[4] = {0, 1, 0, -1};
-    const int dy[4] = {-1, 0, 1, 0};
-    int turns_right = 0;
-    for (int step = 0; step < 300; ++step) {
-        if (board[y][x] == 0) { dir = (dir + 1) % 4; turns_right++; board[y][x] = 1; }
-        else { dir = (dir + 3) % 4; board[y][x] = 0; }
-        x += dx[dir];
-        y += dy[dir];
-        if (x < 0 || y < 0 || x >= size || y >= size) break;
+void sum_pascal_triangle_entries() {
+    const int rows = 10;
+    std::vector<std::vector<long long>> triangle;
+    long long total = 0;
+    for (int r = 0; r < rows; ++r) {
+        std::vector<long long> line(static_cast<std::size_t>(r + 1), 1);
+        for (int k = 1; k < r; ++k) line[k] = triangle[r - 1][k - 1] + triangle[r - 1][k];
+        for (long long v : line) total += v;
+        triangle.push_back(line);
     }
-    int black_cells = 0;
-    for (const auto& row : board) for (int v : row) black_cells += v;
-    int result = black_cells * 1000 + turns_right;
+    long long result = total;
     (void)result;
 }
