@@ -20,5 +20,7 @@ void round_down_power_of_two();
 void find_duplicate_by_xor();
 void compute_interquartile_range();
 void sum_pascal_triangle_entries();
+void simulate_langton_ant();
+void interleave_morton_3d();
 
 #endif

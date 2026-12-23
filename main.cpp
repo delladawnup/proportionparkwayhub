@@ -21,6 +21,8 @@ int main() {
     find_duplicate_by_xor();
     compute_interquartile_range();
     sum_pascal_triangle_entries();
+    simulate_langton_ant();
+    interleave_morton_3d();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();
