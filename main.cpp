@@ -6,7 +6,6 @@ extern "C" void quiet_thicket();
 
 int main() {
     midpoint_value();
-    simulate_langton_ant();
     bit_flip();
     compute_max_row_sum_norm();
     transpose_square_matrix_inplace();

@@ -5,7 +5,6 @@
 #include <vector>
 
 void midpoint_value();
-void simulate_langton_ant();
 void bit_flip();
 void compute_max_row_sum_norm();
 void transpose_square_matrix_inplace();
