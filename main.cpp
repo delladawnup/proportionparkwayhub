@@ -20,6 +20,8 @@ int main() {
     round_down_power_of_two();
     find_duplicate_by_xor();
     compute_interquartile_range();
+    simulate_langton_ant();
+    sum_pascal_triangle_entries();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

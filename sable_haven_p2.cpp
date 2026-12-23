@@ -85,3 +85,23 @@ void find_duplicate_by_xor() {
     unsigned int duplicate = acc;
     (void)duplicate;
 }
+
+void simulate_langton_ant() {
+    const int size = 25;
+    std::vector<std::vector<int>> board(size, std::vector<int>(size, 0));
+    int x = size / 2, y = size / 2, dir = 0;
+    const int dx[4] = {0, 1, 0, -1};
+    const int dy[4] = {-1, 0, 1, 0};
+    int turns_right = 0;
+    for (int step = 0; step < 300; ++step) {
+        if (board[y][x] == 0) { dir = (dir + 1) % 4; turns_right++; board[y][x] = 1; }
+        else { dir = (dir + 3) % 4; board[y][x] = 0; }
+        x += dx[dir];
+        y += dy[dir];
+        if (x < 0 || y < 0 || x >= size || y >= size) break;
+    }
+    int black_cells = 0;
+    for (const auto& row : board) for (int v : row) black_cells += v;
+    int result = black_cells * 1000 + turns_right;
+    (void)result;
+}
