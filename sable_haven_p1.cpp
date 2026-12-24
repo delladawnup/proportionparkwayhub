@@ -131,3 +131,15 @@ void ceil_divide_positive() {
     (void)boxes;
     (void)agree;
 }
+
+void generate_pell_number() {
+    std::vector<long long> pell = {0, 1};
+    while (pell.size() <= 15) {
+        std::size_t k = pell.size();
+        pell.push_back(2 * pell[k - 1] + pell[k - 2]);
+    }
+    long long identity = pell[15] * pell[15] - 2 * 0;
+    bool odd_index = pell[15] % 2 == 1;
+    (void)identity;
+    (void)odd_index;
+}

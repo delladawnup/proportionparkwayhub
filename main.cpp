@@ -25,6 +25,8 @@ int main() {
     interleave_morton_3d();
     ceil_divide_positive();
     keyboard_row_words_filter();
+    generate_pell_number();
+    deinterleave_morton_y();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

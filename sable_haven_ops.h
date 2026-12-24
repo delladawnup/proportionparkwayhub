@@ -24,5 +24,7 @@ void simulate_langton_ant();
 void interleave_morton_3d();
 void ceil_divide_positive();
 void keyboard_row_words_filter();
+void generate_pell_number();
+void deinterleave_morton_y();
 
 #endif

@@ -130,3 +130,15 @@ void keyboard_row_words_filter() {
     }
     (void)same_row.size();
 }
+
+void deinterleave_morton_y() {
+    unsigned int code = 0xC3A5u;
+    unsigned int compacted = code >> 1;
+    compacted &= 0x55555555u;
+    compacted = (compacted | (compacted >> 1)) & 0x33333333u;
+    compacted = (compacted | (compacted >> 2)) & 0x0F0F0F0Fu;
+    compacted = (compacted | (compacted >> 4)) & 0x00FF00FFu;
+    unsigned int y = (compacted | (compacted >> 8)) & 0x0000FFFFu;
+    unsigned int result = y;
+    (void)result;
+}
