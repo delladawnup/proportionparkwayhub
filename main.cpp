@@ -23,6 +23,8 @@ int main() {
     sum_pascal_triangle_entries();
     simulate_langton_ant();
     interleave_morton_3d();
+    ceil_divide_positive();
+    keyboard_row_words_filter();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

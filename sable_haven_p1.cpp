@@ -122,3 +122,12 @@ void simulate_langton_ant() {
     int result = black_cells * 1000 + turns_right;
     (void)result;
 }
+
+void ceil_divide_positive() {
+    long long items = 1003, per_box = 25;
+    long long boxes = items / per_box + (items % per_box != 0 ? 1 : 0);
+    long long via_formula = (items + per_box - 1) / per_box;
+    bool agree = boxes == via_formula;
+    (void)boxes;
+    (void)agree;
+}

@@ -22,5 +22,7 @@ void compute_interquartile_range();
 void sum_pascal_triangle_entries();
 void simulate_langton_ant();
 void interleave_morton_3d();
+void ceil_divide_positive();
+void keyboard_row_words_filter();
 
 #endif
