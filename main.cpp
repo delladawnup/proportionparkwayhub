@@ -29,6 +29,8 @@ int main() {
     deinterleave_morton_y();
     floor_divide_negative();
     count_lattice_points_on_segment();
+    test_segments_intersect();
+    maximum_repeating_substring_k();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

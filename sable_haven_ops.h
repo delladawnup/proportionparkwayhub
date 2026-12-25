@@ -28,5 +28,7 @@ void generate_pell_number();
 void deinterleave_morton_y();
 void floor_divide_negative();
 void count_lattice_points_on_segment();
+void test_segments_intersect();
+void maximum_repeating_substring_k();
 
 #endif

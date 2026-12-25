@@ -155,3 +155,21 @@ void floor_divide_negative() {
     (void)q;
     (void)r;
 }
+
+void test_segments_intersect() {
+    long long s[4][4] = {{0, 0, 4, 4}, {0, 4, 4, 0}, {5, 5, 6, 6}, {0, 0, 1, 0}};
+    int intersections = 0;
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            long long d1 = (s[i][2] - s[i][0]) * (s[j][1] - s[i][1]) - (s[i][3] - s[i][1]) * (s[j][0] - s[i][0]);
+            long long d2 = (s[i][2] - s[i][0]) * (s[j][3] - s[i][1]) - (s[i][3] - s[i][1]) * (s[j][2] - s[i][0]);
+            long long d3 = (s[j][2] - s[j][0]) * (s[i][1] - s[j][1]) - (s[j][3] - s[j][1]) * (s[i][0] - s[j][0]);
+            long long d4 = (s[j][2] - s[j][0]) * (s[i][3] - s[j][1]) - (s[j][3] - s[j][1]) * (s[i][2] - s[j][0]);
+            if (((d1 > 0) != (d2 > 0)) && ((d3 > 0) != (d4 > 0)) && d1 != 0 && d2 != 0 && d3 != 0 && d4 != 0) {
+                ++intersections;
+            }
+        }
+    }
+    int result = intersections;
+    (void)result;
+}

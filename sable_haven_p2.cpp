@@ -156,3 +156,15 @@ void count_lattice_points_on_segment() {
     long long result = dx + 1;
     (void)result;
 }
+
+void maximum_repeating_substring_k() {
+    std::string sequence = "ababc", word = "ab";
+    int k = 0;
+    std::string repeated;
+    while (repeated.size() + word.size() <= sequence.size() + word.size()) {
+        repeated += word;
+        if (sequence.find(repeated) == std::string::npos) break;
+        ++k;
+    }
+    (void)k;
+}
