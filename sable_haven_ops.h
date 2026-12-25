@@ -26,5 +26,7 @@ void ceil_divide_positive();
 void keyboard_row_words_filter();
 void generate_pell_number();
 void deinterleave_morton_y();
+void floor_divide_negative();
+void count_lattice_points_on_segment();
 
 #endif

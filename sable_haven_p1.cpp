@@ -143,3 +143,15 @@ void generate_pell_number() {
     (void)identity;
     (void)odd_index;
 }
+
+void floor_divide_negative() {
+    long long a = -17, b = 5;
+    long long q = a / b;
+    long long r = a % b;
+    if (r != 0 && ((r < 0) != (b < 0))) {
+        --q;
+        r += b;
+    }
+    (void)q;
+    (void)r;
+}

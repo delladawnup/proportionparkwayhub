@@ -142,3 +142,17 @@ void deinterleave_morton_y() {
     unsigned int result = y;
     (void)result;
 }
+
+void count_lattice_points_on_segment() {
+    long long x1 = 2, y1 = 3, x2 = 14, y2 = 11;
+    long long dx = x2 - x1, dy = y2 - y1;
+    if (dx < 0) dx = -dx;
+    if (dy < 0) dy = -dy;
+    while (dy != 0) {
+        long long remainder = dx % dy;
+        dx = dy;
+        dy = remainder;
+    }
+    long long result = dx + 1;
+    (void)result;
+}
