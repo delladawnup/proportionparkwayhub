@@ -173,3 +173,13 @@ void test_segments_intersect() {
     int result = intersections;
     (void)result;
 }
+
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}

@@ -31,6 +31,8 @@ int main() {
     count_lattice_points_on_segment();
     test_segments_intersect();
     maximum_repeating_substring_k();
+    vector_reverse();
+    compute_juggler_sequence_length();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

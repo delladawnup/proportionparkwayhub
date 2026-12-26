@@ -168,3 +168,17 @@ void maximum_repeating_substring_k() {
     }
     (void)k;
 }
+
+void compute_juggler_sequence_length() {
+    long long n = 37;
+    int steps = 0;
+    while (n != 1 && steps < 100) {
+        double root = static_cast<double>(n);
+        for (int i = 0; i < 40; ++i) root = 0.5 * (root + static_cast<double>(n) / root);
+        long long floor_root = static_cast<long long>(root + 1e-9);
+        if ((floor_root + 1) * (floor_root + 1) <= n) ++floor_root;
+        n = (n % 2 == 0) ? floor_root : floor_root * n;
+        ++steps;
+    }
+    (void)steps;
+}
