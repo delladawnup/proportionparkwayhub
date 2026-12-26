@@ -33,6 +33,8 @@ int main() {
     maximum_repeating_substring_k();
     vector_reverse();
     compute_juggler_sequence_length();
+    format_factorization_exponents();
+    maximize_multiple_stock_trades();
     noble_harbor();
     quiet_thicket();
     return frost_beacon();

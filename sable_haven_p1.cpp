@@ -183,3 +183,17 @@ void vector_reverse() {
     for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
     (void)rev;
 }
+
+void format_factorization_exponents() {
+    int value = 2 * 2 * 3 * 5 * 5 * 5 * 7 * 11;
+    std::string text;
+    for (int p = 2; p <= value; ++p) {
+        int exponent = 0;
+        while (value % p == 0) {
+            ++exponent;
+            value /= p;
+        }
+        if (exponent > 0) text += std::to_string(p) + "^" + std::to_string(exponent) + " ";
+    }
+    (void)text;
+}

@@ -182,3 +182,17 @@ void compute_juggler_sequence_length() {
     }
     (void)steps;
 }
+
+void maximize_multiple_stock_trades() {
+    std::vector<int> prices = {7, 1, 5, 3, 6, 4, 2, 8, 5};
+    int profit = 0;
+    int trades = 0;
+    for (std::size_t day = 1; day < prices.size(); ++day) {
+        if (prices[day] > prices[day - 1]) {
+            profit += prices[day] - prices[day - 1];
+            if (day == 1 || prices[day - 1] <= prices[day - 2]) trades++;
+        }
+    }
+    int result = profit * 10 + trades;
+    (void)result;
+}

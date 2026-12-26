@@ -32,5 +32,7 @@ void test_segments_intersect();
 void maximum_repeating_substring_k();
 void vector_reverse();
 void compute_juggler_sequence_length();
+void format_factorization_exponents();
+void maximize_multiple_stock_trades();
 
 #endif
